@@ -41,7 +41,7 @@
     <h2>Faulty Items</h2>
     <p>In the rare case your item arrives with a fault, please reach out to us (with photos, if possible) via our <a href="<?= PUBLIC_URL ?>/contact.php">Contact page</a>, and we'll guide you through the return process.</p>
     <p>We recommend using a tracked and insured shipping service when sending an item back — we can't be held responsible for items lost or damaged in transit. Please keep proof of postage.</p>
-    <p>Once we receive and inspect the item, if it's confirmed faulty, we'll send a replacement or issue a refund (including shipping costs).</p>
+    <p>Once we receive and inspect the item, if it's confirmed faulty, we'll send a replacement or issue a refund (excluding return shipping costs).</p>
 </div>
 
 <div class="warranty-section">

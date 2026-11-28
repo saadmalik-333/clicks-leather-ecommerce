@@ -122,9 +122,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         .contact-container {
-            max-width: 700px;
+            max-width: 1100px;
             margin: 0 auto 4rem;
-            padding: 0 0rem;
+            padding: 0 var(--space-md);
         }
 
         .contact-intro {
@@ -136,6 +136,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             font-size: 1.1rem;
             color: var(--text-secondary);
             line-height: 1.7;
+        }
+
+        .contact-layout-grid {
+            display: grid;
+            grid-template-columns: 0.4fr 0.6fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .contact-info-column {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
         }
 
         .contact-form {
@@ -233,9 +246,159 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             text-align: center;
         }
 
+        /* Removed .contact-info-section styles - replaced with premium contact design */
+
+        /* Contact Section Header */
+        .contact-section-header {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-section-header h2 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-section-header::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background: var(--color-primary);
+        }
+
+        /* Unified Card Style */
+        .contact-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 1.25rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-card-icon {
+            width: 2.5rem;
+            height: 2.5rem;
+            background: var(--color-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-card-icon svg {
+            width: 18px;
+            height: 18px;
+            color: var(--text-light);
+        }
+
+        .contact-card-content {
+            flex: 1;
+        }
+
+        .contact-card-label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.25rem;
+            color: var(--text-secondary);
+        }
+
+        .contact-card-value {
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-card-value a {
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-card-value a:hover {
+            text-decoration: underline;
+        }
+
+        /* Complaints Banner */
+        .complaints-banner {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .complaints-banner-icon {
+            width: 2.5rem;
+            height: 2.5rem;
+            background: var(--color-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .complaints-banner-icon svg {
+            width: 18px;
+            height: 18px;
+            color: var(--text-light);
+        }
+
+        .complaints-banner-content {
+            flex: 1;
+        }
+
+        .complaints-banner h3 {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .complaints-banner p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 0.5rem;
+        }
+
+        .complaints-banner a {
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .complaints-banner a:hover {
+            text-decoration: underline;
+        }
+
+        .complaints-highlight {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .complaints-banner-full {
+            margin-top: 1.5rem;
+        }
+
         @media (max-width: 768px) {
             .contact-hero {
                 height: 300px;
+            }
+
+            .contact-container {
+                padding: 0 var(--space-lg);
             }
 
             .contact-form {
@@ -244,6 +407,44 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             .form-row {
                 grid-template-columns: 1fr;
+            }
+
+            .contact-layout-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact-info-column {
+                gap: 0.75rem;
+            }
+
+            .contact-card {
+                padding: 1rem;
+            }
+
+            .complaints-banner {
+                flex-direction: column;
+                align-items: flex-start;
+                text-align: left;
+                padding: 1.25rem;
+            }
+
+            .complaints-banner-full {
+                margin-top: 1.5rem;
+            }
+
+            .complaints-banner-icon {
+                margin-bottom: 0.75rem;
+            }
+
+            .complaints-banner h3 {
+                margin-bottom: 0.5rem;
+            }
+
+            .complaints-banner p {
+                font-size: 0.9rem;
+                line-height: 1.6;
+                margin-bottom: 0.5rem;
             }
         }
     </style>
@@ -260,22 +461,72 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <div class="contact-container">
             <div class="contact-intro">
-                <p>We'd love to hear from you. Fill out the form below and our team will get back to you within 24-48 hours.</p>
+                <p>We'd love to hear from you. Fill out the form and our team will get back to you within 24-48 hours.</p>
             </div>
 
-            <?php if ($success): ?>
-                <div class="success-message">
-                    Thank you for your message! We'll get back to you soon.
-                </div>
-            <?php endif; ?>
+            <div class="contact-layout-grid">
+                <div class="contact-info-column">
+                    <div class="contact-section-header">
+                        <h2>Contact Details</h2>
+                    </div>
 
-            <?php if ($error): ?>
-                <div class="error-message">
-                    <?= htmlspecialchars($error) ?>
-                </div>
-            <?php endif; ?>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <span class="contact-card-label">Email</span>
+                            <div class="contact-card-value">
+                                <a href="mailto:clicksleather@gmail.com">clicksleather@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
 
-            <form class="contact-form" method="POST" action="">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <span class="contact-card-label">Phone / WhatsApp</span>
+                            <div class="contact-card-value">
+                                <a href="tel:+923193198080">+923193198080</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <span class="contact-card-label">Business Address</span>
+                            <div class="contact-card-value">Shop No 3, Civeec Center, Ali Bahi Road, Quetta, Pakistan</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-column">
+                    <?php if ($success): ?>
+                        <div class="success-message">
+                            Thank you for your message! We'll get back to you soon.
+                        </div>
+                    <?php endif; ?>
+
+                    <?php if ($error): ?>
+                        <div class="error-message">
+                            <?= htmlspecialchars($error) ?>
+                        </div>
+                    <?php endif; ?>
+
+                    <form class="contact-form" method="POST" action="">
                 <?= csrf_field() ?>
                 <div class="form-row">
                     <div class="form-group">
@@ -315,6 +566,22 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 <button type="submit" class="submit-btn">Send Message</button>
             </form>
+                </div>
+            </div>
+
+            <div class="complaints-banner complaints-banner-full">
+                <div class="complaints-banner-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <path d="M9 12l2 2 4-4"></path>
+                    </svg>
+                </div>
+                <div class="complaints-banner-content">
+                    <h3>Complaints Handling</h3>
+                    <p>If you have a complaint, please contact us by email at <a href="mailto:clicksleather@gmail.com">clicksleather@gmail.com</a> or by phone at <a href="tel:+923193198080">+923193198080</a>.</p>
+                    <p>We aim to resolve all complaints within <span class="complaints-highlight">3 to 5 days</span>.</p>
+                </div>
+            </div>
         </div>
     </main>
 

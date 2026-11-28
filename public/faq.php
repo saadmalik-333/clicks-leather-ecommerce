@@ -179,7 +179,7 @@ require_once INCLUDES_PATH . '/functions.php';
 
                 <div class="faq-item">
                     <div class="faq-question">What if the item doesn't fit?</div>
-                    <div class="faq-answer">We offer a free replacement for fit issues. If your item doesn't fit properly, contact us and we'll arrange a replacement at no additional cost to you.</div>
+                    <div class="faq-answer">We offer a replacement for fit issues. If your item doesn't fit properly, contact us and we'll arrange a replacement. You are responsible for return shipping costs.</div>
                 </div>
             </div>
 

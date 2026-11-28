@@ -3,9 +3,9 @@
  * Terms & Conditions Content Partial
  * Used by terms-and-conditions.php and other policy pages for cross-page accordion
  */
-$legal_name      = 'Clicks Leather';
+$legal_name      = 'CLICKS LEATHER';
 $support_email   = 'clicksleather@gmail.com';
-$business_address = '';   // leave empty; if empty, do not show the address line
+$business_address = 'Shop No 3, Civeec Center, Ali Bahi Road, Quetta, Pakistan';
 $last_updated    = 'November 1, 2026';
 ?>
 <div class="policy-section standard">
@@ -15,7 +15,7 @@ $last_updated    = 'November 1, 2026';
 
 <div class="policy-section standard">
     <h2>1. About these terms</h2>
-    <p>These Terms & Conditions apply to your use of the Clicks Leather website and to any order you place with us. Clicks Leather is operated by <?= htmlspecialchars($legal_name) ?> ("we", "us"). By using the website or placing an order you agree to these terms. If you do not agree, please do not use the website.</p>
+    <p>These Terms & Conditions apply to your use of the Clicks Leather website and to any order you place with us. Clicks Leather is operated by <?= htmlspecialchars($legal_name) ?> ("we", "us"), a business based in Pakistan. By using the website or placing an order you agree to these terms. If you do not agree, please do not use the website.</p>
 </div>
 
 <div class="policy-section standard">
@@ -36,6 +36,7 @@ $last_updated    = 'November 1, 2026';
 <div class="policy-section standard">
     <h2>5. Orders and acceptance</h2>
     <p>Placing an order is an offer to buy. Your order is confirmed when we receive your payment. We may cancel or refuse an order, for example if an item is unavailable, if there is a pricing or description error, or if we suspect fraud. If we cancel an order after payment, we will refund you in full.</p>
+    <p>You may cancel your order within 24 hours of placing it. To cancel, please contact us at <?= htmlspecialchars($support_email) ?>. Cancellations are not accepted after 24 hours.</p>
 </div>
 
 <div class="policy-section standard">
@@ -92,4 +93,5 @@ $last_updated    = 'November 1, 2026';
     <h2>16. Contact us</h2>
     <p><?= htmlspecialchars($legal_name) ?><?php if (!empty($business_address)): ?><br><?= htmlspecialchars($business_address) ?><?php endif; ?></p>
     <p>Email: <?= htmlspecialchars($support_email) ?></p>
+    <p>For complaints handling, please see our <a href="<?= PUBLIC_URL ?>/contact.php">Contact page</a>.</p>
 </div>

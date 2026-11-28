@@ -40,7 +40,7 @@
         },
         {
             keywords: ['fit', 'size', 'doesnt fit', 'too big', 'too small', 'wrong size', 'replacement', 'size issue', 'fitting', 'does not fit', 'size problem', 'exchange size'],
-            answer: 'We offer a free replacement for fit issues. If your item doesn\'t fit properly, contact us and we\'ll arrange a replacement at no additional cost to you.',
+            answer: 'We offer a replacement for fit issues. If your item doesn\'t fit properly, contact us and we\'ll arrange a replacement. You are responsible for return shipping costs.',
             type: 'static'
         },
         {
