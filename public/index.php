@@ -222,12 +222,12 @@ $hero_description = get_setting($pdo, 'hero_description', 'Discover our collecti
             <div class="review-card">
                 <div class="stars">★★★★★</div>
                 <p class="review-text">"Fast shipping and incredible quality. Will definitely be buying more as gifts."</p>
-                <p class="reviewer-name">- Sarah L.</p>
+                <p class="reviewer-name">- Bryon L.</p>
             </div>
             <div class="review-card">
                 <div class="stars">★★★★★</div>
                 <p class="review-text">"The best wallet I've ever owned. Worth every penny."</p>
-                <p class="reviewer-name">- David R.</p>
+                <p class="reviewer-name">- Daniel R.</p>
             </div>
         </div>
     </section>
